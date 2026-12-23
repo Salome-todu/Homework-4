@@ -1,0 +1,83 @@
+.main-text{
+    margin-top:100px;
+    margin-left:721px;
+    font-weight: 600;
+    font-size: 48px;
+    width:478px;
+    height: 58px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    display: inline-block;
+}
+
+
+  .card-text{
+    width: 290px;
+    height: 54px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #32343A;
+   
+  } 
+
+  .p-card-text{
+    color: #71747B;
+    width: 290px;
+    height: 52px;
+    font-size: 16px;
+    font-weight: 400;
+
+  }
+
+  .card-text-2{
+    width: 418px;
+    height: 24px;
+    font-size: 20px;
+    font-weight: 500;
+    color: black;
+    
+  }
+
+  .p-card-text-2{
+    color: #71747B;
+    width: 418px;
+    height: 38px;
+    font-size: 16px;
+    font-weight: 400;
+  }
+
+  .link{
+    text-decoration: none;
+  }
+
+  .card-1{
+    margin: 228px 1182px 142px 408px;
+    padding: 20px;
+    display: inline-block;
+   
+  }
+
+  .card-2{
+    margin: 284px 503px 191px 929px;
+    padding: 20px;
+    display: inline-block;
+  }
+  .button-1{
+    width: 54px;
+    height: 19px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 6px;
+    background-color: #71747B;
+    display: inline-block;
+     }
+
+  .button-2{
+    width: 63px;
+    height: 19px;
+    font-size: 16px;
+    font-weight: 600;
+    background-color: #32343A;
+    display: inline-block;
+     }
+
